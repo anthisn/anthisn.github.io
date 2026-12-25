@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一级CFA_CFA一级考试_CFA一级备考</title>
+<meta name="description" content="一级CFA备考指南：CFA一级考试科目、报名流程、备考时间规划、官方资料与模拟练习，助你系统掌握一级CFA核心考点。">
+<meta name="keywords" content="一级CFA,CFA一级考试,CFA一级备考,CFA一级报名,CFA一级科目">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="一级CFA_CFA一级考试_CFA一级备考">
+<meta property="og:description" content="一级CFA备考指南：CFA一级考试科目、报名流程、备考时间规划、官方资料与模拟练习。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.cfalevel1.example/">
+<style>
+:root{
+  --brand:#0f5c6e;
+  --brand-2:#14798f;
+  --brand-3:#e0f2f5;
+  --accent:#c98a1b;
+  --ink:#1d2b30;
+  --ink-2:#46606a;
+  --line:#d7e3e7;
+  --bg:#f4fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,92,110,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand);letter-spacing:.5px}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:800;
+}
+.nav-links{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.5rem .8rem;border-radius:8px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-3);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:9px;
+  padding:.45rem .7rem;font-size:1.15rem;color:var(--brand);cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  background:linear-gradient(150deg,#0d5466 0%,#14798f 55%,#1a94ad 100%);
+  color:#fff;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
+  border-radius:50%;background:rgba(255,255,255,.07);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;margin:.2rem 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd88a}
+.hero p{margin:0 0 1.4rem;color:#dff2f6;max-width:52ch}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.22rem .75rem;border-radius:999px;font-size:.82rem;letter-spacing:.4px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:10px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#2a1c00}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(201,138,27,.35);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.02rem;margin:0 0 .7rem;color:#ffe2a8}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.92rem;color:#e6f6f9}
+.hero-card li{margin-bottom:.35rem}
+
+/* Stats */
+.stats{background:var(--card);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0}
+.stat{text-align:center}
+.stat strong{display:block;font-size:clamp(1.3rem,2.6vw,1.9rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* Sections */
+section.block{padding:clamp(2.4rem,5vw,3.8rem) 0}
+.sec-head{margin-bottom:1.8rem;max-width:70ch}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;color:var(--brand);
+  position:relative;padding-left:.8rem;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:4px;border-radius:3px;
+  background:linear-gradient(var(--brand),var(--accent));
+}
+.sec-head p{margin:0;color:var(--ink-2)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:0 1px 2px rgba(15,92,110,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d6dd;
+}
+.card h3{margin:.1rem 0 .5rem;font-size:1.06rem;color:var(--ink)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:var(--brand-3);border-radius:999px;padding:.1rem .6rem;margin-bottom:.6rem;
+}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto;
+}
+.search-box input{
+  padding:.48rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:.9rem;width:min(240px,48vw);background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#8ba1a9}
+.no-result{display:none;color:var(--ink-2);font-size:.9rem;padding:.6rem 0}
+
+/* Plan timeline */
+.timeline{display:grid;gap:1rem}
+.step{
+  display:grid;grid-template-columns:64px 1fr;gap:1rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+.step:hover{box-shadow:var(--shadow);border-color:#b9d6dd}
+.step .num{
+  width:52px;height:52px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;
+}
+.step h3{margin:.15rem 0 .35rem;font-size:1.04rem}
+.step p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* Article block */
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.3rem,3vw,2.1rem);box-shadow:0 1px 2px rgba(15,92,110,.05);
+}
+.article h2{color:var(--brand);font-size:clamp(1.25rem,2.4vw,1.6rem);margin-top:0}
+.article h3{font-size:1.05rem;margin:1.5rem 0 .5rem;color:var(--ink)}
+.article p{margin:0 0 .95rem;color:var(--ink-2)}
+.article ul{padding-left:1.2rem;color:var(--ink-2);margin:0 0 1rem}
+.article li{margin-bottom:.4rem}
+.quote{
+  border-left:4px solid var(--accent);background:#fdf7ea;padding:.85rem 1.1rem;
+  border-radius:0 10px 10px 0;color:#6a4c12;margin:0 0 1.1rem;font-size:.95rem;
+}
+.action-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;align-items:center}
+.mini-btn{
+  background:var(--brand-3);border:1px solid #b9d6dd;color:var(--brand);font-weight:700;
+  border-radius:10px;padding:.5rem 1rem;font-size:.88rem;cursor:pointer;transition:all .18s;
+  display:inline-flex;align-items:center;gap:.4rem;
+}
+.mini-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini-btn.liked{background:#e3553f;border-color:#e3553f;color:#fff}
+.mini-btn.saved{background:var(--accent);border-color:var(--accent);color:#2a1c00}
+
+/* FAQ */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.65rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;
+  color:var(--ink);padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{color:var(--brand);transition:transform .22s;flex:none}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem;color:var(--ink-2);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(135deg,#0d5466,#14798f);color:#fff;border-radius:var(--radius);
+  padding:clamp(1.6rem,4vw,2.6rem);text-align:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.6vw,1.75rem)}
+.cta p{margin:0 0 1.3rem;color:#dff2f6}
+.cta .btn-primary:hover{text-decoration:none}
+
+/* Footer */
+footer.site{background:#0b3f4d;color:#c6dde3;padding:2.2rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer.site li{margin-bottom:.4rem}
+footer.site a{color:#a6cdd6}
+footer.site a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8fb4bd;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast + back to top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#0d3b46;color:#fff;padding:.65rem 1.15rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#topBtn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:var(--shadow);
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:.9rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem 4vw 1rem;box-shadow:0 12px 22px rgba(15,92,110,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .6rem}
+  .g3,.g2{grid-template-columns:1fr}
+  .step{grid-template-columns:1fr;gap:.6rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"一级CFA",
+  "url":"https://www.cfalevel1.example/",
+  "inLanguage":"zh-CN",
+  "description":"一级CFA备考指南：CFA一级考试科目、报名流程、备考时间规划、官方资料与模拟练习。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"一级CFA备考中心",
+    "url":"https://www.cfalevel1.example/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="一级CFA 首页">
+      <span class="mark">CFA</span>
+      <span>一级CFA</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#subjects">考试科目</a></li>
+      <li><a href="#plan">备考规划</a></li>
+      <li><a href="#materials">资料方法</a></li>
+      <li><a href="#guide">备考解析</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">2026 考季 · 系统化备考方案</span>
+        <h1>一级CFA，<em>把备考路径一次走通</em></h1>
+        <p>一级CFA是特许金融分析师认证的第一道关口，共十门科目、两场机考。这里整理了科目权重、报名节点、复习节奏与做题方法，帮助你用一条清晰的路线完成 CFA 一级考试的准备。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#plan">查看备考规划</a>
+          <a class="btn btn-ghost" href="#subjects">了解考试科目</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>一级CFA 关键信息速览</h2>
+        <ul>
+          <li>考试形式：机考，两场各约 2 小时 15 分钟</li>
+          <li>科目数量：十门，道德与职业准则权重最高</li>
+          <li>常见投入：有效学习 300 小时左右</li>
+          <li>推荐节奏：基础理解 → 专题强化 → 模考冲刺</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="一级CFA备考数据概览">
+    <div class="wrap stats-grid">
+      <div class="stat"><strong>10</strong><span>考试科目数量</span></div>
+      <div class="stat"><strong>180</strong><span>道题目总量</span></div>
+      <div class="stat"><strong>300h+</strong><span>建议有效学时</span></div>
+      <div class="stat"><strong>2</strong><span>场机考分段</span></div>
+    </div>
+  </section>
+
+  <section class="block" id="subjects">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>一级CFA 考试科目与权重分布</h2>
+        <p>一级CFA覆盖了金融分析的基础知识框架，各科目权重不同，复习投入应当与权重和自身基础相匹配。以下按报考类别整理，方便按需筛选。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="科目筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="core">核心权重</button>
+        <button class="chip" data-cat="quant">数理工具</button>
+        <button class="chip" data-cat="market">市场与产品</button>
+        <div class="search-box">
+          <label for="subjectSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索科目</label>
+          <input type="search" id="subjectSearch" placeholder="搜索科目，如财务、衍生品" aria-label="搜索科目">
+        </div>
+      </div>
+
+      <div class="grid g3" id="subjectGrid">
+        <article class="card" data-cat="core">
+          <span class="tag">核心权重</span>
+          <h3>道德与职业准则</h3>
+          <p>权重区间最高，是 CFA 一级决定成败的科目。重点掌握七大准则、GIPS 基础要求与典型情境判断，答题时优先采用“最严格、最守规”的选项。</p>
+        </article>
+        <article class="card" data-cat="core">
+          <span class="tag">核心权重</span>
+          <h3>财务报表分析</h3>
+          <p>理解三大报表之间的勾稽关系，熟悉存货、长期资产、收入确认、税项与租赁的处理差异，学会从附注中读出经营质量的信号。</p>
+        </article>
+        <article class="card" data-cat="quant">
+          <span class="tag">数理工具</span>
+          <h3>数量方法</h3>
+          <p>涵盖货币时间价值、统计描述、概率分布、假设检验与一元回归。计算题比例高，需要把公式背后的经济含义和适用条件一并记牢。</p>
+        </article>
+        <article class="card" data-cat="quant">
+          <span class="tag">数理工具</span>
+          <h3>经济学</h3>
+          <p>微观部分关注供给需求与市场结构，宏观部分关注经济增长、货币政策与汇率。理解传导机制比死记结论更能应对情景题。</p>
+        </article>
+        <article class="card" data-cat="market">
+          <span class="tag">市场与产品</span>
+          <h3>权益投资</h3>
+          <p>包括市场组织、指数编制、行业分析和估值方法。重点区分折现模型与乘数模型，并能读懂估值结果的敏感性。</p>
+        </article>
+        <article class="card" data-cat="market">
+          <span class="tag">市场与产品</span>
+          <h3>固定收益</h3>
+          <p>债券定价、收益率曲线、久期与凸性是一级CFA的核心考点。要能把利率变动对价格的影响直接量化出来。</p>
+        </article>
+        <article class="card" data-cat="market">
+          <span class="tag">市场与产品</span>
+          <h3>衍生品</h3>
+          <p>远期、期货、期权与互换的定价逻辑和用途。重点掌握无套利定价的思路，理解多头与空头的现金流方向。</p>
+        </article>
+        <article class="card" data-cat="market">
+          <span class="tag">市场与产品</span>
+          <h3>另类投资</h3>
+          <p>房地产、私募股权、对冲基金和大宗商品的常见特征与估值思路。掌握各资产的风险来源与流动性差异。</p>
+        </article>
+        <article class="card" data-cat="market">
+          <span class="tag">市场与产品</span>
+          <h3>公司金融与组合管理</h3>
+          <p>资本预算、资本结构、公司治理与组合理论。把资金成本、风险收益匹配与投资约束条件的逻辑串起来。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有匹配的科目，请更换关键词或切换筛选条件。</p>
+    </div>
+  </section>
+
+  <section class="block" id="plan" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>一级CFA 备考四阶段规划</h2>
+        <p>备考 CFA 一级考试最怕临考突击。按下面的节奏推进，把 300 小时拆进每周，学习强度会稳定很多。</p>
+      </div>
+      <div class="timeline">
+        <div class="step">
+          <div class="num">01</div>
+          <div>
+            <h3>摸底与框架搭建（约 4 周）</h3>
+            <p>用官方教材或结构化讲义通读一遍。目标是知道一级CFA每门课讲什么、考什么，建立目录级别的知识地图，同时完成一次模拟测，找出薄弱科目。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <div>
+            <h3>精读与计算突破（约 8 周）</h3>
+            <p>把数量方法、财务分析、固定收益这三门计算量较大的科目放在精力最足的时间段。每学完一小节立刻做配套题，错题当日回看，不积压。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <div>
+            <h3>专题强化与记忆固化（约 4 周）</h3>
+            <p>按科目刷题建立手感，对道德与准则类内容改用情境题强化。这个阶段要开始固定使用一套公式清单和易错概念表，反复过筛。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <div>
+            <h3>全真模考与状态调整（考前 3 周）</h3>
+            <p>按考试时长完成整卷模拟，训练两场之间的体能分配与时间控制。最后一周少做新题，专攻错题本，保证考场状态稳定。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="materials">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>资料选择与刷题方法</h2>
+        <p>一级CFA的复习资料不在多而在精。一套能用透的体系，远胜于五六份东拼西凑的讲义。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>官方教材与学习结果说明</h3>
+          <p>学习结果说明（LOS）是最可靠的复习边界，每一条都对应可考的结论。建议把 LOS 当作检查清单，逐条确认掌握程度，避免盲目扩展。</p>
+        </article>
+        <article class="card">
+          <h3>章节习题与错题本</h3>
+          <p>章节练习的作用在于检验理解，而不是刷数量。错题要标注错因：概念混淆、公式记错还是读题偏差，三类问题对应完全不同的补救方法。</p>
+        </article>
+        <article class="card">
+          <h3>全真模考与时间管理</h3>
+          <p>一级CFA每道题平均时间有限，遇到超纲或陌生题应果断标记跳过。模考时优先统计正确率与空白题比例，据此调整考场策略。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>一级CFA 备考观察与解读</h2>
+        <p>结合近几个考季的反馈，整理出几条对考生更有参考价值的判断。</p>
+      </div>
+
+      <article class="article" id="article">
+        <h2>2026 考季一级CFA 备考要点解析</h2>
+        <p>一级CFA的难点并不在单一知识点的深度，而在于十门科目的广度与切换速度。很多考生在数量、财务、固定收益上投入充分，却在道德与职业准则上失分，最终与通过线擦肩而过。把高权重科目和低投入科目放在同一张计划表上统筹，是一级CFA备考最实用的原则。</p>
+        <h3>先建立做题节奏，再追求正确率</h3>
+        <p>一级CFA是选择题为主的机考，做题节奏本身就是能力的一部分。建议从强化阶段起就使用限时练习，每十道题记录一次用时，逐步把单题平均时间压到考试要求以内。正确率低时不必焦虑，先确认是知识盲区还是时间压力导致的读题失误，再针对性补强。</p>
+        <h3>把公式变成可复用的判断工具</h3>
+        <p>固定收益、数量方法和衍生品都有大量公式。机械背诵容易在考场上失效，更好的做法是能说清每个公式在什么条件下成立、变动一个变量会带来什么结果。一级CFA的不少题目正是通过改变条件来考察这种理解深度。</p>
+        <h3>道德科目的应试逻辑</h3>
+        <p>道德与职业准则在 CFA 一级中的权重突出。它考察的是职业判断，而非记忆背诵。面对情境题，可以先排除明显违规或明显过于宽松的选项，再优先选择保护客户利益、维护市场诚信、遵守披露义务的做法。审慎与透明，通常就是正确方向。</p>
+        <div class="quote">提示：一级CFA的备考效果取决于连续性和反馈速度。每天固定两小时并当日复盘错题，通常比周末集中十小时更有效。</div>
+        <h3>考前最后两周的做法</h3>
+        <p>这个阶段不宜再大量接触新内容。把错题本和公式清单各过三遍，保持整套模考的练习频率，让身体适应两场考试的间歇节奏。考前调整作息，在考试时段进行模拟，能够明显降低临场失误。</p>
+
+        <div class="action-row">
+          <button class="mini-btn" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">128</span></button>
+          <button class="mini-btn" id="saveBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="mini-btn" id="copyBtn">🔗 复制链接</button>
+          <button class="mini-btn" id="shareBtn">📤 分享</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>一级CFA 常见问题</h2>
+        <p>关于报名、备考与考试安排的常见疑问，点击展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一级CFA需要多少备考时间？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>多数考生需要 250 至 350 小时的有效学习时间。英语阅读能力的差异、是否具备财经背景会影响实际所需时长，建议先做一次模拟测试，再据此倒排周计划。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">CFA一级考试几天可以考完？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>一级CFA机考在一个考试日内完成，分上下两场，中间有休息时间。建议提前熟悉考场位置与两场之间的时间安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">零基础能通过一级CFA吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以。一级CFA的内容本身不要求高深的数学功底，但需要较强的自学规划能力。零基础考生应把数量方法和财务分析的前置概念补足，并预留更长的学习周期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一级CFA有必要报班学习吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>并非必须。若自律性较强且能坚持按表格推进，自学完全可行；若时间紧张或需要外部监督，结构化课程能帮助压缩理解成本，但最终仍取决于个人做题与复盘量。</p></div>
+        </div>
+      </div>
+
+      <div class="cta" style="margin-top:2rem">
+        <h2>开始你的一级CFA 备考</h2>
+        <p>先确定目标考季，再按四阶段规划拆解每周任务，把 300 小时落到实处。</p>
+        <a class="btn btn-primary" href="#plan">回到备考规划</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>一级CFA 备考中心</h3>
+        <p style="margin:.2rem 0 0;font-size:.9rem">专注 CFA 一级备考信息整理，内容涵盖考试科目、报名节点、复习方法与模考策略，帮助考生建立清晰的备考路径。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#subjects">一级CFA 考试科目</a></li>
+          <li><a href="#plan">备考四阶段规划</a></li>
+          <li><a href="#materials">资料与刷题方法</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>备考要点</h3>
+        <ul>
+          <li>道德与准则权重优先</li>
+          <li>数量与财务分开重点突破</li>
+          <li>模考训练时间分配能力</li>
+          <li>错题本持续复盘</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 一级CFA 备考中心</span>
+      <span>一级CFA · CFA一级考试 · CFA一级备考 · 站内信息仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 科目筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#subjectGrid .card');
+  var searchInput=document.getElementById('subjectSearch');
+  var noResult=document.getElementById('noResult');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOK=(activeCat==='all')||(card.dataset.cat===activeCat);
+      var text=(card.textContent||'').toLowerCase();
+      var kwOK=kw===''||text.indexOf(kw)>-1;
+      var show=catOK&&kwOK;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    noResult.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?n+1:n-1;
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeBtn.firstChild.textContent=liked?'👍 已赞 ':'👍 点赞 ';
+  });
+
+  /* 收藏 */
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+    showToast(saved?'已加入收藏列表':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制');}catch(e){showToast('复制失败，请手动复制');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      showToast('可复制页面链接分享给同学');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){topBtn.classList.add('show');}else{topBtn.classList.remove('show');}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
